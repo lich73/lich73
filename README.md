@@ -40,6 +40,6 @@ Hoy oriento mi carrera a bases de datos e infraestructura cloud. Me gusta automa
 
 ### 📚 Aprendiendo ahora
 
-- Bases de datos relacionales y SQL (Duoc UC)
+- Bases de datos, Oracle SQL
 - Servicios de AWS, hacia la certificación Cloud Practitioner
 - Kotlin
